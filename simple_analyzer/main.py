@@ -2,6 +2,8 @@ from simple_analyzer.analyzer import Analyzer
 import random
 import time
 
+print("loop started")
+
 with open("config/config.txt", "r") as f :
    first_line =  f.readline()
    interval = int(first_line.split("=")[1])
