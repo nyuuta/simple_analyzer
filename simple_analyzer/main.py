@@ -23,7 +23,7 @@ while True :
     print("Increasing pairs:", analyzer.increasing_pairs())
     
     current_seconds = time.localtime().tm_sec
-    if len(analyzer.numbers) >= sequence_length and current_seconds == 0:
+    if len(analyzer.numbers) >= sequence_length and current_seconds == 0 :
         print("Stopping loop: reached sequence_length and full minute.")
         break
 
