@@ -2,6 +2,16 @@ class Analyzer :
     def __init__(self) :
         self.numbers = []
 
+    def average(self):
+        if not self.numbers:
+            return 0
+        return sum(self.numbers) / len(self.numbers)
+
+    def range_difference(self):
+        if not self.numbers:
+            return 0
+        return max(self.numbers) - min(self.numbers)
+
     def add_number(self, x) :
         self.numbers.append(x)
 
